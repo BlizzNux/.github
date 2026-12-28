@@ -1,10 +1,9 @@
 # BlizzNux
 
-**Blizzard games on Linux.** A free launcher that runs Battle.net and its games through Proton, with no Steam needed.
+**Blizzard games on Linux.** The free [BlizzNux Launcher](https://linkrobins.com/BlizzNux/launcher) installs and runs Battle.net games through Proton without Steam.
 
-- **[BlizzNux Launcher](https://linkrobins.com/BlizzNux/launcher)**: installs and starts Battle.net on Linux. Get the [latest release](https://github.com/BlizzNux/launcher/releases/latest) as an AppImage, deb or rpm.
-- **[blizznux.com](https://blizznux.com)**: guides, news, known issues and the compatibility table, which shows whether each game's current build runs on Linux.
+[Download the latest release](https://linkrobins.com/BlizzNux/launcher/releases/latest) as an AppImage, DEB or RPM.
 
-I maintain the launcher on Link Robins. Please [open issues](https://linkrobins.com/BlizzNux/launcher/issues) and [submit pull requests](https://linkrobins.com/BlizzNux/launcher/pulls) there. GitHub mirrors the code and downloads.
+I maintain [BlizzNux on Link Robins](https://linkrobins.com/BlizzNux). Please [open issues](https://linkrobins.com/BlizzNux/launcher/issues) and [submit pull requests](https://linkrobins.com/BlizzNux/launcher/pulls) there. GitHub mirrors the code and downloads.
 
 Not affiliated with Blizzard Entertainment.
